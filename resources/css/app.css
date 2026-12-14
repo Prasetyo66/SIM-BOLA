@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans: Inter, sans-serif;
+    --color-accent: #2563EB;
+    --color-accent-content: #2563EB;
+    --color-accent-foreground: #FFFFFF;
+    --color-feedloop-primary: #2563EB;
+    --color-feedloop-secondary: #6B7280;
+    --color-feedloop-bg: #F9FAFB;
+    --color-feedloop-surface: #FFFFFF;
+    --color-feedloop-success: #16A34A;
+    --color-feedloop-warning: #D97706;
+    --color-feedloop-error: #DC2626;
+}
